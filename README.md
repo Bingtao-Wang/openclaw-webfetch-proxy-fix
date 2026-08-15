@@ -1,3 +1,5 @@
+
+
 # OpenClaw web_fetch Proxy Fix
 
 [![GitHub stars](https://img.shields.io/github/stars/Bingtao-Wang/openclaw-webfetch-proxy-fix?style=social)](https://github.com/Bingtao-Wang/openclaw-webfetch-proxy-fix)
@@ -50,7 +52,7 @@ OpenClaw 的 web_fetch 存在**两个代码层面的问题**，导致它无法�
 
 ## 一键修复
 
-> **注意**：脚本默认代理端口为 `7897`。如果你的代理监听在其他端口（如 V2RayN 默认 `10808`），请在 `gateway.cmd` 和启动脚本中修改对应端口号。
+> **注意**：启动脚本默认代理端口为 `7897`。如果你的代理监听在其他端口（如 V2RayN 默认 `10808`），请在 `gateway.cmd` 和启动脚本中修改对应端口号。
 >
 > 常见代理默认端口：
 > | 代理软件 | 默认 HTTP 端口 |
